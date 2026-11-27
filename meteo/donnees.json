@@ -1,7 +1,7 @@
 {
  "commune": "Andance",
  "departement": "26",
- "maj": "2026-11-27T18:46:25Z",
+ "maj": "2026-11-27T19:01:22Z",
  "source": "classeur des relevés de Andance",
  "referentiel": [
   {
@@ -10,7 +10,9 @@
    "lat": 45.244445,
    "lon": 4.844278,
    "flux": "verre",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.235326,
+   "lonO": 4.798338
   },
   {
    "site": "ANDE-02",
@@ -18,7 +20,9 @@
    "lat": 45.244445,
    "lon": 4.844278,
    "flux": "emballages",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.235326,
+   "lonO": 4.798338
   },
   {
    "site": "ANDE-02",
@@ -26,7 +30,9 @@
    "lat": 45.244445,
    "lon": 4.844278,
    "flux": "papier",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.235326,
+   "lonO": 4.798338
   },
   {
    "site": "ANDE-01",
@@ -34,7 +40,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "verre",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   },
   {
    "site": "ANDE-01",
@@ -42,7 +50,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "emballages",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   },
   {
    "site": "ANDE-01",
@@ -50,7 +60,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "papier",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   },
   {
    "site": "ANDE-01",
@@ -58,7 +70,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "ordures_menageres",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   },
   {
    "site": "ANDE-01",
@@ -66,7 +80,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "carton",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   },
   {
    "site": "ANDE-01",
@@ -74,7 +90,9 @@
    "lat": 45.244449,
    "lon": 4.84426,
    "flux": "textile",
-   "nbUnites": 1
+   "nbUnites": 1,
+   "latO": 45.239853,
+   "lonO": 4.796071
   }
  ],
  "aVerifier": [],
