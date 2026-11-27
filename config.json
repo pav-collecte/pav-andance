@@ -1,0 +1,37 @@
+{
+  "_": "Généré par n8n depuis l’onglet Parametres du classeur de la commune. Ne pas modifier ici : ce serait écrasé.",
+  "commune": {
+    "nom": "Andance",
+    "departement": "07",
+    "codePostal": "07340",
+    "codeInsee": "07009",
+    "prefixeCode": "AND",
+    "maire": "Christelle REYNAUD",
+    "telephone": "04 75 34 22 33",
+    "email": "mairie@andance.fr",
+    "siteMairie": "https://www.andance.fr",
+    "logo": "logo.png",
+    "logoDrive": "https://drive.google.com/file/d/1d1XJXNVV2gOK2qrVFxzKNJlgdTUbR3Ok/view"
+  },
+  "adresses": {
+    "application": "https://pav-collecte.github.io/pav-andance/",
+    "meteo": "https://pav-collecte.github.io/pav-andance/meteo/",
+    "referentiel": "meteo/donnees.json"
+  },
+  "terrain": {
+    "rayonM": 100,
+    "precisionMaxM": 30,
+    "alerteJours": 2
+  },
+  "mentions": {
+    "source": "classeur de la commune, feuilles Référentiel et Observations"
+  },
+  "depot": {
+    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+  },
+  "photos": {
+    "hebergeur": "google-drive",
+    "vue": "https://drive.google.com/file/d/{id}/view",
+    "vignette": "https://drive.google.com/thumbnail?id={id}&sz=w{largeur}"
+  }
+}
