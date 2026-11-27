@@ -1,12 +1,12 @@
 {
  "commune": "Andance",
  "departement": "26",
- "maj": "2026-11-27T16:01:28Z",
+ "maj": "2026-11-27T17:46:23Z",
  "source": "classeur des relevés de Andance",
  "referentiel": [],
  "aVerifier": [
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -14,7 +14,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -22,7 +22,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -30,7 +30,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -38,7 +38,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -46,7 +46,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-01",
+   "site": "ANDE-01",
    "nom": "Route de Talencieux",
    "lat": 45.239853,
    "lon": 4.796071,
@@ -54,7 +54,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-02",
+   "site": "ANDE-02",
    "nom": "Chemin Côte de Montalivet",
    "lat": 45.235326,
    "lon": 4.798338,
@@ -62,7 +62,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-02",
+   "site": "ANDE-02",
    "nom": "Chemin Côte de Montalivet",
    "lat": 45.235326,
    "lon": 4.798338,
@@ -70,7 +70,7 @@
    "nbUnites": 1
   },
   {
-   "site": "AND-02",
+   "site": "ANDE-02",
    "nom": "Chemin Côte de Montalivet",
    "lat": 45.235326,
    "lon": 4.798338,
