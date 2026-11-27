@@ -1,0 +1,82 @@
+{
+ "commune": "Andance",
+ "departement": "26",
+ "maj": "2026-11-27T16:01:28Z",
+ "source": "classeur des relevés de Andance",
+ "referentiel": [],
+ "aVerifier": [
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.239853,
+   "lon": 4.796071,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.235326,
+   "lon": 4.798338,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.235326,
+   "lon": 4.798338,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "AND-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.235326,
+   "lon": 4.798338,
+   "flux": "papier",
+   "nbUnites": 1
+  }
+ ],
+ "observations": []
+}
