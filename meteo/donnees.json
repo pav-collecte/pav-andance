@@ -1,82 +1,82 @@
 {
  "commune": "Andance",
  "departement": "26",
- "maj": "2026-11-27T17:46:23Z",
+ "maj": "2026-11-27T18:46:25Z",
  "source": "classeur des relevés de Andance",
- "referentiel": [],
- "aVerifier": [
+ "referentiel": [
+  {
+   "site": "ANDE-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.244445,
+   "lon": 4.844278,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANDE-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.244445,
+   "lon": 4.844278,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANDE-02",
+   "nom": "Chemin Côte de Montalivet",
+   "lat": 45.244445,
+   "lon": 4.844278,
+   "flux": "papier",
+   "nbUnites": 1
+  },
   {
    "site": "ANDE-01",
    "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
+   "lat": 45.244449,
+   "lon": 4.84426,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANDE-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.244449,
+   "lon": 4.84426,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANDE-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.244449,
+   "lon": 4.84426,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANDE-01",
+   "nom": "Route de Talencieux",
+   "lat": 45.244449,
+   "lon": 4.84426,
    "flux": "ordures_menageres",
    "nbUnites": 1
   },
   {
    "site": "ANDE-01",
    "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-01",
-   "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-01",
-   "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
-   "flux": "papier",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-01",
-   "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
+   "lat": 45.244449,
+   "lon": 4.84426,
    "flux": "carton",
    "nbUnites": 1
   },
   {
    "site": "ANDE-01",
    "nom": "Route de Talencieux",
-   "lat": 45.239853,
-   "lon": 4.796071,
+   "lat": 45.244449,
+   "lon": 4.84426,
    "flux": "textile",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-02",
-   "nom": "Chemin Côte de Montalivet",
-   "lat": 45.235326,
-   "lon": 4.798338,
-   "flux": "verre",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-02",
-   "nom": "Chemin Côte de Montalivet",
-   "lat": 45.235326,
-   "lon": 4.798338,
-   "flux": "emballages",
-   "nbUnites": 1
-  },
-  {
-   "site": "ANDE-02",
-   "nom": "Chemin Côte de Montalivet",
-   "lat": 45.235326,
-   "lon": 4.798338,
-   "flux": "papier",
    "nbUnites": 1
   }
  ],
+ "aVerifier": [],
  "observations": []
 }
